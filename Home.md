@@ -1,7 +1,5 @@
 # Welcome to the htstatus wiki!
 
-Moved to vision: https://github.com/kvarak/htstatus/wiki
-
 ## Collected possible future changes
 
 1. Cycle-training
